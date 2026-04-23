@@ -1,0 +1,20 @@
+Code Python exécuté:
+
+list1 = [5, 2, 9]
+list2 = [3, 8, 1]
+
+# Trier les listes
+list1.sort()
+list2.sort()
+
+# Additionner les listes triées
+result = list1 + list2
+
+# Afficher le résultat
+print('Listes triées:', list1, list2)
+print('Addition des deux listes triées:', result)
+
+
+Résultats d'exécution :
+- Listes triées : [2, 5, 9] [1, 3, 8]
+- Addition des deux listes triées : [2, 5, 9, 1, 3, 8]
